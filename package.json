@@ -1,0 +1,14 @@
+{
+  "name": "force-ozel-oda",
+  "version": "1.0.0",
+  "description": "Force Özel Oda Discord Botu",
+  "main": "force_ozel_oda.js",
+  "type": "module",
+  "scripts": {
+    "start": "node force_ozel_oda.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0",
+    "dotenv": "^16.6.1"
+  }
+}
